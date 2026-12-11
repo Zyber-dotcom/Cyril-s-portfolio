@@ -1,0 +1,19 @@
+/* chatbot.css */
+.chat-widget-btn {
+    position: fixed; bottom: 20px; right: 20px;
+    width: 60px; height: 60px; border-radius: 50%;
+    background: #e02020; color: white; border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); cursor: pointer; z-index: 2000;
+}
+.chat-window {
+    position: fixed; bottom: 90px; right: 20px; width: 350px; height: 500px;
+    background: #111; border: 1px solid #333; border-radius: 12px;
+    display: none; flex-direction: column; overflow: hidden; z-index: 2000;
+}
+.chat-header { background: #e02020; color: white; padding: 15px; font-weight: bold; }
+.chat-messages { flex: 1; padding: 15px; overflow-y: auto; color: white; }
+.chat-input { padding: 15px; display: flex; gap: 5px; }
+.chat-input input { flex: 1; padding: 8px; border-radius: 4px; border: 1px solid #333; }
+.message { margin-bottom: 10px; padding: 8px; border-radius: 8px; }
+.user-msg { background: #e02020; align-self: flex-end; }
+.bot-msg { background: #222; }
