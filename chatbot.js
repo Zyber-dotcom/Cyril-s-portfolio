@@ -1,5 +1,5 @@
 // chatbot.js
-const CHAT_API_URL = '/api/chat'; // Relative URL for Vercel
+const CHAT_API_URL = 'https://cyril-portfolio-rho.vercel.app/api/chat'; 
 
 function toggleChat() {
     const win = document.getElementById('chatWindow');
