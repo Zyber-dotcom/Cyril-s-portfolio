@@ -17,7 +17,7 @@ function addMessage(sender, text) {
 
 async function sendMessage() {
     const input = document.getElementById('chatInput');
-    const msg = msg.value.trim();
+    const msg = input.value.trim();
     if (!msg) return;
 
     addMessage('user', msg);
