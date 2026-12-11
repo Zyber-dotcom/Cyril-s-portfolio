@@ -14,6 +14,10 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   try {
+    if (!process.env.GEMINI_API_KEY) {
+      console.error("GEMINI_API_KEY is missing");
+      return res.status(500).json({ error: 'Configuration error: API key missing' });
+    }
     const { messages } = req.body;
     
     // Use the latest Gemini model
@@ -30,6 +34,7 @@ module.exports = async (req, res) => {
 
     return res.status(200).json({ reply });
   } catch (error) {
-    return res.status(500).json({ error: 'Failed to connect to AI' });
+    console.error("AI Error:", error);
+    return res.status(500).json({ error: 'Failed to connect to AI', details: error.message });
   }
 };
